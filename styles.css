@@ -260,8 +260,8 @@ nav .right a span {
 .hero-section .headshot img {
   width: 350px;
   height: auto;
-  /* exact ratio of the original 1280x1432 photo, keeps layout pixel-identical */
-  aspect-ratio: 1280 / 1432;
+  /* square photo (1280x1280) -> true circle; reserves the space before the image loads */
+  aspect-ratio: 1 / 1;
   border-radius: 50%;
 }
 
